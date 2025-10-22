@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giphy Cursor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Giphy Mouse Cursor</h1>
+
+    <div class="api-key-section">
+      <input type="text" id="apiKey" placeholder="Enter your Giphy API Key">
+      <button id="saveApiKey">Save API Key</button>
+      <p class="info">Get your free API key at <a href="https://developers.giphy.com/" target="_blank">developers.giphy.com</a></p>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Search for a GIF (e.g., 'arrow', 'pointer', 'hand')">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="options-section">
+      <label>
+        Cursor Size:
+        <select id="cursorSize">
+          <option value="16">Small (16px)</option>
+          <option value="24">Medium (24px)</option>
+          <option value="32" selected>Large (32px)</option>
+          <option value="48">Extra Large (48px)</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="results" class="results-grid"></div>
+
+    <div class="controls">
+      <button id="resetCursor" class="reset-btn">Reset to Default Cursor</button>
+      <button id="toggleCursor" class="toggle-btn">Disable Custom Cursor</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

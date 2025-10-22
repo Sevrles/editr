@@ -1,0 +1,14 @@
+/* CSS injected by content script for cursor styling */
+
+/* This file is loaded by the content script but the actual cursor styles
+   are dynamically generated in content.js based on user selection */
+
+/* Ensure cursor changes are visible */
+html, body {
+  cursor: inherit;
+}
+
+/* Override any cursor restrictions from websites */
+* {
+  cursor: inherit !important;
+}
